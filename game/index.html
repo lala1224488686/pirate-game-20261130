@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Tide — Pirate Captain</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; padding: 0; background: #0a1a2e; height: 100%; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; background: #123a5c; box-shadow: 0 0 60px rgba(0,0,0,.6); }
+  #hint {
+    position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: rgba(255,244,214,.75); font: 13px/1.4 Georgia, serif; letter-spacing: .04em;
+    text-shadow: 0 1px 2px #000; pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="hint">W/S sails &nbsp;·&nbsp; A/D helm &nbsp;·&nbsp; Mouse aim, click or Space to fire &nbsp;·&nbsp; C sell cargo &nbsp;·&nbsp; E drink rum &nbsp;·&nbsp; P pause &nbsp;·&nbsp; R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
